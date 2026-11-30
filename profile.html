@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>home page</title>
+       <link href="style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <div id="nav_bar">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+ 
+        <div class = "container_title"> 
+            <span> Profile page </span>
+        </div>
+
+        <div class = "container">
+            <div class = "profile_left_panel">
+                    <div>
+                        <img src= "images/profile.jpg" alt="profile" />
+                        <input type="file" id="profile_pic" name="profile_pic" >
+                    </div>
+            </div>
+
+            <div class = "profile_right_panel">
+                <div>
+                    <label> First Name </label>
+                    <input type="text" id="first_name" name="first_name">
+                    <label> Last Name </label>
+                    <input type="text" id="last_name" name="last_name">
+                    <label> Address </label>
+                    <textarea name="address" rows="5"></textarea>
+                    <label> Phone </label>
+                    <input type="number" name="phone" id="phone" >
+                    <label> Email </label>
+                    <input type="email" name="email" id="email" >
+                    <label> Hobbies </label>
+                    <input type="checkbox" name="hobbies[]" value="reading" > Reading
+                    <input type="checkbox" name="hobbies[]" value="hiking" > Hiking
+                    <input type="checkbox" name="hobbies[]" value="riding" > Riding
+                    <label> Gender </label>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
