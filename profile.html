@@ -12,6 +12,7 @@
             <a href="contact.html">Contact Us</a>
             <a href="login.html">Login</a>
             <a href="register.html">Register</a>
+            <a href="profile.html">Profile</a>
         </div>
  
         <div class = "container_title"> 
@@ -33,17 +34,23 @@
                     <label> Last Name </label>
                     <input type="text" id="last_name" name="last_name">
                     <label> Address </label>
-                    <textarea name="address" rows="5"></textarea>
+                        <textarea name="address" rows="5"></textarea>
                     <label> Phone </label>
                     <input type="number" name="phone" id="phone" >
                     <label> Email </label>
                     <input type="email" name="email" id="email" >
-                    <label> Hobbies </label>
-                    <input type="checkbox" name="hobbies[]" value="reading" > Reading
-                    <input type="checkbox" name="hobbies[]" value="hiking" > Hiking
-                    <input type="checkbox" name="hobbies[]" value="riding" > Riding
+                    <label> Interests </label>
+                    <input type="checkbox" name="interest[]" value="reading" > Reading
+                    <input type="checkbox" name="interest[]" value="riding"/>Riding
+                    <input type="checkbox" name="interest[]" value="hiking"/>Hiking
+                    <input type="checkbox" name="interest[]" value="travel"/>Travelling
                     <label> Gender </label>
+                        <input type="radio" name="gender" value="M"/>Male
+                        <input type="radio" name="gender" value="F"/>Female
                 </div>
+                <div>
+                    <input type="submit" 
+                    id="submit_btn" value="Update">
             </div>
         </div>
     </body>

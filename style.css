@@ -53,9 +53,9 @@
         }
 
         .container{
-                height: 300px;
+                height: auto;
                 width: 100%;
-                background-color: rgb(179, 176, 194) ;
+                background-color: lightcyan  ;
                 display: flex;
                 gap: 50px;
                 padding: 20px
@@ -68,7 +68,7 @@
         }
 
         .profile_left_panel {
-            background-color: violet;
+            background-color:rgb(224, 158, 224);
         }
 
         .profile_right_panel {
@@ -80,25 +80,31 @@
             flex-direction: column;
         }
 
-        .container input {
+        .container input  {
             display: inline-block;
-            width: 100%;
+            width: 60%;
+            background-color: azure;
+        }
+
+        .container textarea  {
+            width: 60%;
+            color: #131213;
         }
 
         .container label {
             display: inline-block;
             width: 100%;
-            
         }
 
         .container_title {
             display: flex;
             background-color: #191b9c;
+            color: antiquewhite;
             justify-content: center;
             align-items: center;
             height: 60px;
             font-size: large;
-            font-weight: bold;
+            font-weight: 3px;
 
         }
         .product{
