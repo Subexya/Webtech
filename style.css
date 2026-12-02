@@ -75,10 +75,14 @@
             background-color: rgb(87, 201, 131) ;
         }
 
+        container div {
+            display: block;
+            flex-direction: column;
+        }
+
         .container input {
             display: inline-block;
             width: 100%;
-            
         }
 
         .container label {
