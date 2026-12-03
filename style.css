@@ -63,7 +63,7 @@
 
         .profile_left_panel, .profile_right_panel {
             width: 30%;
-            height: 6450px;
+            height: 500px;
             padding: 40px;
         }
 
@@ -184,5 +184,5 @@
             height: 100px;
             width: 100%;
             background-color: #4191b6 ;
-            color: white;
+            color: rgb(255, 255, 255);
         }

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Media Query Demo </title>
+        <meta name="viewport" content="width=device-width initial-scale=1.0" >
+        <style>
+            #submit_btn {
+                background-color: brown;
+                color: white;
+            }
+
+            @media (max-width:780px){
+                #submit_btn {
+                background-color: rgb(216, 53, 4);
+                padding: 50px;
+                color: wheat;
+                display: block;
+                width:100%;
+                }
+                #title {
+                    font-size: 50px;
+                    font-weight: bold;
+                    color: rgb(4, 157, 177);
+                    display:block;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <input type="button" name="submit_btn" id="submit_btn" value="click here" >
+        <div id="title"> Hello this is Web Tech</div>
+    </body>
+</html>
