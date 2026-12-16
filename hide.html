@@ -1,19 +1,24 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title> JS basic</title>
+        <title> JS HIDE</title>
 
         <style>
-            #box{
+            /*#box{
                 height: 90px;
                 width: 90px;
                 background-color: red
+            }*/
+            #green_box {
+                height:200px;
+                width:200px;
+                background-color: green;
             }
 
         </style> 
 
         <script>
-            function show_hide(){
+            /*function show_hide(){
                 var box = document.getElementById("box");
                 if (box.style.display=="none"){
                     document.getElementById("box").style.display="block";
@@ -29,14 +34,33 @@
             function show(){
                 document.getElementById("box").style.display ="block";
             } */
+           function hide_show_green_box(){
+            var greenbox=document.getElementById("green_box");
+            document.getElementById("btn").style.backgroundColor="red";
+            if(greenbox.style.display=="none"){
+                document.getElementById("btn").style.backgroundColor="red";
+                document.getElementById("green_box").style.display="block";
+                document.getElementById("btn").innerText="Hide";
+
+            }
+            else{
+                document.getElementById("green_box").style.display="none";
+                document.getElementById("btn").style.backgroundColor="green";
+                document.getElementById("btn").innerText="Show";
+
+            }
+           }
+           function changecolor (){
+             document.getElementById("green_box").style.backgroundColor="pink";
+           }
+           function changeback (){
+             document.getElementById("green_box").style.backgroundColor="green";
+           }
         </script>
     </head>
     <body>
-        <div id="box" ></div>
-        <br>
-        <button onclick="show_hide()"> Hide/Show the box </button> 
-    <!--    <button onclick="hide()"  ondblclick="show()"> Hide the box </button>
-    <button onclick="show()"> Show the box </button> -->
-
+        <div id="green_box" onmouseover="changecolor() " onmouseout="changeback()"></div>
+        <button onclick="hide_show_green_box()"id="btn">Hide</button>
+        /* exam 5 marks que*/
     </body>
 </html>
