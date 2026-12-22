@@ -44,7 +44,7 @@ function validateRegForm(){
     let error = false;
     let phone = document.getElementById("phone").value.trim();
 
-    const phonePattern = /^[0-9]{10} $/;
+    const phonePattern = /^[0-9]{10}$/;
     if (!phonePattern(phone)){
         document.getElementById("phone_error").innerText = "Invalid phone number";
     }
