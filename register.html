@@ -3,6 +3,7 @@
     <head>
         <title> Register form </title>
         <link href="style.css" rel="stylesheet">
+        <script src="validate.js"> </script>
     </head>
     <body>
         <div id="nav_bar">
@@ -18,12 +19,21 @@
             <form action="register.php" method="post">
                 <div>
                     <label> First name </label>
-                    <input type="text" id="first_name" name="first_name"/>
+                    <input type="text" id="first_name" name="first_name"
+                         placeholder="Enter first name"/>
                 </div>
 
                 <div>
                     <label> Last name </label>
-                    <input type="text" id="last_name" name="last_name"/>
+                    <input type="text" id="last_name" name="last_name"
+                         placeholder="Enter last name"/>
+                </div>
+
+                <div>
+                    <label> Phone </label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="Enter phone number"/>
+                    <!---   maxlength="10"/> -->
                 </div>
 
                 <div>
@@ -41,7 +51,8 @@
                 
                 <div>
                     <label> Email </label>
-                    <input type="email" id="email" name="email"/>
+                    <input type="email" id="email" name="email"
+                         placeholder="Enter email"/>
                 </div>
 
                 <div>
