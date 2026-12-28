@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> JQuery Demo </title>
+        <script src="jquery-4.1.0.min.js" ></script>
+
+        <style>
+            #box{
+                height: 100px;
+                width: 100px;
+                background-color: pink;
+            }
+        </style>
+
+        <script>
+            $(document).ready(function() {
+                $("#btn").click(function() {
+                   // $("#box").toggle(); 
+                  //  $("#box").slideToggle(2000);
+                      $("#box").slideUp(2000).slideDown(2000); 
+                    //  alert("jquery works");
+                });
+            });
+        </script>
+    </head>
+    
+    
+    <body>
+        <div id="box"></div>
+        <button id="btn" > Button </button>
+    </body>
+</html>
+
