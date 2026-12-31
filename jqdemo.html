@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title> JQuery Demo </title>
+      <script src="jquery-4.1.0.min.js" ></script>
+
+      <style>
+            #box{
+                height: 700px;
+                width: 120px;
+                background-color: pink;
+                margin-top: 30px;
+            }
+            #body{
+               justify-content: center;
+               align-items: center;
+               display: flex;
+            }
+      </style>
+
+      <script>
+        /* function display(){
+            document.write("Hello! <br>");
+         }
+         setInterval(display, 2000); 
+
+         function changeColor(){
+            let color = ["red", "blue", "green", "yellow", "purple"];
+            let index = Math.floor(Math.random()*5);
+            bg = color[index];
+            document.getElementById("body").style.backgroundColor = bg;
+        }
+        setInterval(changeColor, 2000); */
+
+         let angle = 0;
+         setInterval(() => {
+            angle += 10;
+            $("#box").css("transform", "rotate("+angle+"deg)");
+         }, 100);
+      </script>
+
+   </head>
+    <body id="body" > 
+         <div id="box"></div>
+    </body>
+</html>
